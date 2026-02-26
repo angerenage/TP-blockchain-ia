@@ -1,0 +1,41 @@
+[ {
+  "index" : 0,
+  "timestamp" : "2026-02-26T10:21:58.319014300Z",
+  "eventId" : "EVT-000",
+  "artist" : "SYSTEM",
+  "status" : "CREATED",
+  "ticketOwner" : "SYSTEM",
+  "data" : "Depart chaine logistique",
+  "previousHash" : "0",
+  "hash" : "954326de9e500ef99d2c98bf561e4e7038a48b87feaeedd05036b7ef8aa7d6fe"
+}, {
+  "index" : 1,
+  "timestamp" : "2026-02-26T10:21:58.422164500Z",
+  "eventId" : "EVT-101",
+  "artist" : "Daft Punk",
+  "status" : "ISSUED",
+  "ticketOwner" : "Alice",
+  "data" : "Ticket emitted",
+  "previousHash" : "954326de9e500ef99d2c98bf561e4e7038a48b87feaeedd05036b7ef8aa7d6fe",
+  "hash" : "5cfb4abd510c6a56e3c9799e3a0dec8da8b272153cb2c469fc95360c68fde720"
+}, {
+  "index" : 2,
+  "timestamp" : "2026-02-26T10:21:58.422164500Z",
+  "eventId" : "EVT-101",
+  "artist" : "Daft Punk",
+  "status" : "TRANSFERRED",
+  "ticketOwner" : "Bob",
+  "data" : "Ticket transferred from Alice to Bob",
+  "previousHash" : "5cfb4abd510c6a56e3c9799e3a0dec8da8b272153cb2c469fc95360c68fde720",
+  "hash" : "ba61f4ae3c34e6818725e71d85479544221157cdb65aae61df0f275b9b412a96"
+}, {
+  "index" : 3,
+  "timestamp" : "2026-02-26T10:21:58.422164500Z",
+  "eventId" : "EVT-101",
+  "artist" : "Daft Punk",
+  "status" : "USED",
+  "ticketOwner" : "Bob",
+  "data" : "Ticket validated at venue entrance",
+  "previousHash" : "ba61f4ae3c34e6818725e71d85479544221157cdb65aae61df0f275b9b412a96",
+  "hash" : "eb3131140855c91e7c77459b8641d09ec5f2d52c407553458657ab47af6f276a"
+} ]
